@@ -1,0 +1,9 @@
+# Derived gameplay frames (regenerated from a capture) — large & not needed in repo.
+assets/frames/
+assets/store/bg.png
+
+# Build output
+*.zip
+
+# OS
+.DS_Store

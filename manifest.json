@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Runner — Offline Mini Game",
+  "version": "1.0.0",
+  "description": "A fun offline endless-runner mini game in your toolbar. Jump and duck past obstacles, beat your high score. No internet needed.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Runner — play a quick game",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}
